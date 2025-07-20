@@ -1,0 +1,66 @@
+import logging
+
+from selenium.common import NoSuchElementException
+
+from Utilities.LogUtil import Logger
+from appium.webdriver.common.appiumby import AppiumBy
+from Utilities import configReader
+from Utilities.scroll_util import ScrollUtil
+
+log = Logger(__name__, logging.INFO)
+
+
+class BasePage:
+
+    def __init__(self, driver):
+        self.driver = driver
+
+    def click(self, locator):
+        if str(locator).endswith("_XPATH"):
+            self.driver.find_element(AppiumBy.XPATH,(configReader.readConfig("locators", locator))).click()
+        elif str(locator).endswith("_ACCESSIBILITYID"):
+            self.driver.find_element(AppiumBy.ACCESSIBILITY_ID,(configReader.readConfig("locators", locator))).click()
+        elif str(locator).endswith("_ID"):
+            self.driver.find_element(AppiumBy.ID,(configReader.readConfig("locators", locator))).click()
+        elif str(locator).endswith("_ANDROID_UIAUTOMATOR"):
+            self.driver.find_element(AppiumBy.ANDROID_UIAUTOMATOR,(configReader.readConfig("locators", locator))).click()
+        log.logger.info("Clicking on an Element "+ str(locator))
+
+    def clickIndex(self, locator, index):
+        if str(locator).endswith("_XPATH"):
+            self.driver.find_elements(AppiumBy.XPATH,(configReader.readConfig("locators", locator)))[index].click()
+        elif str(locator).endswith("_ACCESSIBILITYID"):
+            self.driver.find_elements(AppiumBy.ACCESSIBILITY_ID,(configReader.readConfig("locators", locator)))[index].click()
+        elif str(locator).endswith("_ID"):
+            self.driver.find_elements(AppiumBy.ID,(configReader.readConfig("locators", locator)))[index].click()
+        elif str(locator).endswith("_ANDROID_UIAUTOMATOR"):
+            self.driver.find_elements(AppiumBy.ANDROID_UIAUTOMATOR,(configReader.readConfig("locators", locator)))[index].click()
+        log.logger.info("Clicking on an Element "+ str(locator) + "with index : " + str(index))
+
+    def type(self, locator, value):
+        if str(locator).endswith("_XPATH"):
+            self.driver.find_element(AppiumBy.XPATH,(configReader.readConfig("locators", locator))).send_keys(value)
+        elif str(locator).endswith("_ACCESSIBILITYID"):
+            self.driver.find_element(AppiumBy.ACCESSIBILITY_ID,(configReader.readConfig("locators", locator))).send_keys(value)
+        elif str(locator).endswith("_ID"):
+            self.driver.find_element(AppiumBy,(configReader.readConfig("locators", locator)).send_keys(value))
+        elif str(locator).endswith("_ANDROID_UIAUTOMATOR"):
+            self.driver.find_element(AppiumBy.ANDROID_UIAUTOMATOR,(configReader.readConfig("locators", locator))).send_keys(value)
+        log.logger.info("Typing in an Element "+ str(locator)+ " entered the value as : "+ str(value))
+
+    def getText(self, locator):
+        if str(locator).endswith("_XPATH"):
+            text = self.driver.find_element(AppiumBy.XPATH,(configReader.readConfig("locators", locator))).text
+        elif str(locator).endswith("_ACCESSIBILITYID"):
+            text = self.driver.find_element(AppiumBy.ACCESSIBILITY_ID,(configReader.readConfig("locators", locator))).text
+        elif str(locator).endswith("_ID"):
+            text = self.driver.find_element(AppiumBy.ID,(configReader.readConfig("locators", locator))).text
+        elif str(locator).endswith("_ANDROID_UIAUTOMATOR"):
+            text = self.driver.find_element(AppiumBy.ANDROID_UIAUTOMATOR,(configReader.readConfig("locators", locator))).text
+        #log.logger.info("Getting text from an element "+ str(locator))
+        return text
+
+    #def scroll_and_click_by_description(self, desc: str):
+        #el = ScrollUtil.scroll_to_description(desc, self.driver)
+        #el.click()
+

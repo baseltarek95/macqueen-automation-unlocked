@@ -1,0 +1,109 @@
+2025-07-19 17:05:57,237 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:06:19,129 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:08:59,881 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:09:09,219 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:12:52,360 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:18:45,232 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:19:01,410 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:26:05,994 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_ACCESSIBILITYID
+2025-07-19 17:26:21,941 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_ACCESSIBILITYID
+2025-07-19 17:31:11,505 - BasePage.py:[24] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:31:27,743 - BasePage.py:[24] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:38:57,560 - BasePage.py:[24] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 17:38:57,719 - BasePage.py:[24] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 17:38:58,915 - BasePage.py:[46] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:15:03,753 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:15:03,891 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:15:04,720 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:19:12,363 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:19:12,498 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:19:13,334 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:23:30,508 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:23:30,647 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:23:31,435 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Saudi']
+2025-07-19 23:29:42,005 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:29:42,128 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:29:42,915 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:29:45,003 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:30:44,238 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:30:44,355 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:30:45,168 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:30:47,179 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:30:47,295 - BasePage.py:[25] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-19 23:30:47,433 - BasePage.py:[25] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-19 23:30:48,389 - BasePage.py:[25] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-19 23:32:57,909 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:32:58,039 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:32:59,565 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:33:01,836 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:33:01,974 - BasePage.py:[25] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-19 23:33:02,141 - BasePage.py:[25] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-19 23:33:03,129 - BasePage.py:[25] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-19 23:36:38,204 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:36:38,325 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:36:39,280 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:36:41,297 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:36:41,420 - BasePage.py:[25] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-19 23:36:41,553 - BasePage.py:[25] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-19 23:36:42,547 - BasePage.py:[25] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-19 23:37:32,283 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:37:32,403 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:37:33,326 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:37:35,267 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:37:35,393 - BasePage.py:[25] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-19 23:37:35,529 - BasePage.py:[25] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-19 23:37:36,523 - BasePage.py:[25] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-19 23:37:37,203 - BasePage.py:[25] - [INFO] - Clicking on an Element setAdults_ANDROID_UIAUTOMATOR
+2025-07-19 23:37:37,870 - BasePage.py:[25] - [INFO] - Clicking on an Element setAdults_ANDROID_UIAUTOMATOR
+2025-07-19 23:37:40,588 - BasePage.py:[25] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-19 23:42:08,140 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:42:08,288 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:42:09,892 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:42:11,886 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:42:12,500 - BasePage.py:[25] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-19 23:42:12,613 - BasePage.py:[25] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-19 23:42:13,603 - BasePage.py:[25] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-19 23:42:14,249 - BasePage.py:[25] - [INFO] - Clicking on an Element setChildren_ANDROID_UIAUTOMATOR
+2025-07-19 23:42:14,889 - BasePage.py:[25] - [INFO] - Clicking on an Element setChildren_ANDROID_UIAUTOMATOR
+2025-07-19 23:42:16,032 - BasePage.py:[25] - [INFO] - Clicking on an Element setChildren_ANDROID_UIAUTOMATOR
+2025-07-19 23:42:17,199 - BasePage.py:[25] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-19 23:43:55,056 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:43:55,193 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:43:56,033 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:43:58,273 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:43:58,440 - BasePage.py:[25] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-19 23:43:58,586 - BasePage.py:[25] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-19 23:43:59,577 - BasePage.py:[25] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-19 23:44:00,505 - BasePage.py:[25] - [INFO] - Clicking on an Element setAdults_ANDROID_UIAUTOMATOR
+2025-07-19 23:44:01,168 - BasePage.py:[25] - [INFO] - Clicking on an Element setAdults_ANDROID_UIAUTOMATOR
+2025-07-19 23:44:01,852 - BasePage.py:[25] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-19 23:44:50,089 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:44:50,262 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:44:51,861 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:44:53,778 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:44:53,941 - BasePage.py:[25] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-19 23:44:54,533 - BasePage.py:[25] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-19 23:44:55,546 - BasePage.py:[25] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-19 23:44:56,214 - BasePage.py:[25] - [INFO] - Clicking on an Element setAdults_ANDROID_UIAUTOMATOR
+2025-07-19 23:44:56,868 - BasePage.py:[25] - [INFO] - Clicking on an Element setAdults_ANDROID_UIAUTOMATOR
+2025-07-19 23:44:57,529 - BasePage.py:[25] - [INFO] - Clicking on an Element setAdults_ANDROID_UIAUTOMATOR
+2025-07-19 23:44:58,184 - BasePage.py:[25] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-19 23:47:39,623 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:47:39,796 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:47:40,922 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:47:43,383 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:47:43,495 - BasePage.py:[25] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-19 23:47:43,611 - BasePage.py:[25] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-19 23:47:44,589 - BasePage.py:[25] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-19 23:47:45,632 - BasePage.py:[25] - [INFO] - Clicking on an Element setRoom_ACCESSIBILITYID
+2025-07-19 23:47:46,489 - BasePage.py:[25] - [INFO] - Clicking on an Element setRoom_ACCESSIBILITYID
+2025-07-19 23:47:46,617 - BasePage.py:[25] - [INFO] - Clicking on an Element setRoom_ACCESSIBILITYID
+2025-07-19 23:47:47,226 - BasePage.py:[25] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-19 23:55:22,225 - BasePage.py:[25] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-19 23:55:22,348 - BasePage.py:[25] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-19 23:55:23,462 - BasePage.py:[47] - [INFO] - Typing in an Element SearchText_ANDROID_UIAUTOMATOR entered the value as : ['Dubai']
+2025-07-19 23:55:25,444 - BasePage.py:[25] - [INFO] - Clicking on an Element SearchLocation_ANDROID_UIAUTOMATOR
+2025-07-19 23:55:25,599 - BasePage.py:[25] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-19 23:55:25,730 - BasePage.py:[25] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-19 23:55:26,724 - BasePage.py:[25] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-19 23:55:27,382 - BasePage.py:[25] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
