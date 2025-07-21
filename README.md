@@ -34,10 +34,13 @@ ________________________________________
 3. Configuration:
    
       (under ConfigrationData/):
+   
           •	Contains locator keys in [locators]
           •	Other settings (URLs, timeouts) in separate sections
+   
       (under Excel/):
           •	Data-driven inputs (e.g. list of search cities)
+   
       (under TestCases/):
           •	Defines desired capabilities for Appium
 ________________________________________
