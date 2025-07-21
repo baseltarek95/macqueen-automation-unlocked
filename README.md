@@ -59,17 +59,18 @@ ________________________________________
             pip install -r requirements.txt
 ________________________________________
 5. Running Tests
-  Start Appium (default port 4723):
- 	  appium
-  Execute tests:
-    •	Run all tests:
- 	      pytest TestCases --alluredir=allureReports
-    •	Run specific test:
- 	      pytest TestCases/test_search_hotel.py --alluredir=allureReports
+    Start Appium (default port 4723):
+ 	      appium
+    Execute tests:
+        •	Run all tests:
+ 	          pytest TestCases --alluredir=allureReports
+        •	Run specific test:
+ 	          pytest TestCases/test_search_hotel.py --alluredir=allureReports
  	
  	 6. Generating Reports
-
         After tests complete:
-        •	allure serve allureReports
+      
+            •	allure serve allureReports
+      
 This will launch a browser-based Allure report with detailed test results.
 ________________________________________
