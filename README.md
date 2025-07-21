@@ -14,24 +14,31 @@ Before you begin, ensure you have the following installed and configured:
 ________________________________________
 2. Project Structure
 DIRECTORY	DESCRIPTION
-ConfigrationData/	INI files with locators & config settings
-Excel/	Excel test-data (e.g. cities list)
-Page/	Page Object Model classes
-TestCases/	pytest tests & fixtures
-Utilities/	Helpers: config reader, data provider, scroll
-Logs/	Auto-generated run logs
-allureReports/	Allure result files (git-ignored)
-requirements.txt	Python dependencies
+  ConfigrationData/	INI files with locators & config settings
+
+  Excel/	Excel test-data (e.g. cities list)
+
+  Page/	Page Object Model classes
+
+  TestCases/	pytest tests & fixtures
+
+  Utilities/	Helpers: config reader, data provider, scroll
+
+  Logs/	Auto-generated run logs
+
+  allureReports/	Allure result files (git-ignored)
+
+  requirements.txt	Python dependencies
 ________________________________________
 
 3. Configuration
-(under ConfigrationData/):
-  •	Contains locator keys in [locators]
-  •	Other settings (URLs, timeouts) in separate sections
-(under Excel/):
-  •	Data-driven inputs (e.g. list of search cities)
-(under TestCases/):
-  •	Defines desired capabilities for Appium
+  (under ConfigrationData/):
+    •	Contains locator keys in [locators]
+    •	Other settings (URLs, timeouts) in separate sections
+  (under Excel/):
+    •	Data-driven inputs (e.g. list of search cities)
+  (under TestCases/):
+    •	Defines desired capabilities for Appium
 ________________________________________
 4. Installation
 Clone the repo:
