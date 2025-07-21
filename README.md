@@ -49,12 +49,14 @@ ________________________________________
 4. Installation
     Clone the repo:
         git clone git@github.com:MacQueenTech/macqueen-automation.git
+   
         cd macqueen-automation
+   
         Create & activate virtual env:
-        python -m venv .venv
+           python -m venv .venv
 
-    Install Python packages:
-        pip install -r requirements.txt
+        Install Python packages:
+            pip install -r requirements.txt
 ________________________________________
 5. Running Tests
   Start Appium (default port 4723):
