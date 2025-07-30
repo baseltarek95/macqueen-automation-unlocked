@@ -1,7 +1,6 @@
 from Page.BasePage import BasePage
 from Page.DestinationSearchPage import DestinationSearchPage
-
-
+from Page.ProfilePage import ProfilePage
 
 
 class HomeScreen(BasePage):
@@ -22,3 +21,4 @@ class HomeScreen(BasePage):
 
     def gotoProfile(self):
         self.click("Profile_XPATH")
+        return ProfilePage(self.driver)

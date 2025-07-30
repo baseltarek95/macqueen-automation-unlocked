@@ -430,3 +430,1073 @@
 2025-07-21 01:16:16,970 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
 2025-07-21 01:16:17,085 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
 2025-07-21 01:16:17,766 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 01:42:50,192 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 01:42:50,406 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 01:42:51,298 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Cairo
+2025-07-21 01:42:53,950 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 01:42:54,096 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 01:42:55,117 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 01:42:56,278 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 01:43:01,426 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 01:43:06,380 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 01:43:07,258 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 01:43:09,775 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 01:43:09,917 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 01:43:11,176 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 01:43:11,929 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 01:43:12,686 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 01:43:13,447 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 01:43:14,206 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 01:43:14,982 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 01:43:15,744 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 01:43:17,782 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 01:43:17,919 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 01:43:18,643 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 01:43:41,693 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 01:43:41,842 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 01:43:42,702 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 01:43:44,972 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 01:43:45,107 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 01:43:46,077 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 01:43:47,604 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 01:43:50,292 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 01:43:55,376 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 01:43:56,250 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 01:44:00,241 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 01:44:00,369 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 01:44:01,115 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 01:44:02,184 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 01:44:02,935 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 01:44:03,686 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 01:44:04,471 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 01:44:05,245 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 01:44:05,907 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 01:44:07,516 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 01:44:08,096 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 01:44:08,815 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:18:55,896 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:18:56,073 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:18:57,670 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Cairo
+2025-07-21 18:19:00,778 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:19:00,928 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:19:01,929 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:19:03,120 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:19:09,524 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:19:38,617 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:19:39,263 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:19:40,186 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 18:19:42,316 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:19:42,484 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:19:42,644 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:19:43,989 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:19:48,584 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:19:54,141 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 18:19:55,044 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 18:19:57,172 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 18:19:57,933 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 18:19:59,495 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 18:20:00,260 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 18:20:01,020 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 18:20:01,968 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 18:20:02,716 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 18:20:03,499 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 18:20:04,178 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 18:20:05,779 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 18:20:05,936 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 18:20:06,673 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:39:51,232 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:39:51,930 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:39:52,844 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Cairo
+2025-07-21 18:39:55,198 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:39:55,381 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:39:55,598 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:39:56,618 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:40:03,916 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:40:31,445 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:40:31,689 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:40:33,276 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 18:40:35,662 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:40:35,840 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:40:36,878 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:40:38,536 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:40:41,855 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:40:46,593 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 18:40:47,640 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 18:40:49,431 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 18:40:50,656 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 18:40:51,460 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 18:40:52,228 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 18:40:53,006 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 18:40:53,776 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 18:40:54,538 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 18:40:55,328 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 18:40:56,015 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 18:40:57,642 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 18:40:57,812 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 18:40:58,557 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:43:26,778 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:43:27,007 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:43:28,591 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 18:43:31,137 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:43:31,321 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:43:32,601 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:43:33,293 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:43:42,947 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:44:12,237 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:44:12,411 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:44:13,222 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 18:44:15,405 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:44:15,580 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:44:16,580 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:44:17,925 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:44:21,312 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:44:25,982 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 18:44:27,399 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 18:44:28,816 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 18:44:29,698 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 18:44:31,086 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 18:44:31,222 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 18:44:32,607 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 18:44:32,770 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 18:44:33,504 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 18:44:34,266 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 18:44:34,944 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 18:44:36,555 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 18:44:36,726 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 18:44:37,469 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:48:24,764 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:48:24,985 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:48:26,737 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 18:48:28,913 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:48:29,110 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:48:30,613 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:48:31,840 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:48:38,982 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:48:46,511 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 18:48:47,829 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 18:48:50,213 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 18:48:50,810 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 18:48:51,576 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 18:48:52,316 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 18:48:53,717 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 18:48:53,875 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 18:48:54,642 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 18:48:55,437 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 18:48:56,088 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 18:48:57,726 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 18:48:57,907 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 18:48:58,648 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:48:58,648 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToBuy_BUTTON
+2025-07-21 18:49:12,435 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:49:13,118 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:49:14,042 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 18:49:16,236 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:49:16,417 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:49:16,584 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:49:17,872 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:49:22,456 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:49:27,609 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 18:49:28,492 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 18:49:33,102 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 18:49:33,861 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 18:49:34,638 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 18:49:35,902 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 18:49:36,637 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 18:49:37,393 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 18:49:38,815 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 18:49:38,961 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 18:49:39,635 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 18:49:41,210 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 18:49:41,874 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 18:49:42,600 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:49:42,601 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToBuy_BUTTON
+2025-07-21 18:50:18,581 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:50:19,427 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:50:21,056 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 18:50:22,798 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:50:22,956 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:50:23,109 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:50:25,150 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:50:31,923 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:50:38,897 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 18:50:39,779 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 18:50:41,896 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 18:50:42,678 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 18:50:43,444 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 18:50:44,172 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 18:50:44,931 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 18:50:45,678 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 18:50:47,102 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 18:50:47,247 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 18:50:47,909 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 18:50:49,493 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 18:50:49,633 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 18:50:50,832 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:50:50,832 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToBuy_BUTTON
+2025-07-21 18:51:04,561 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:51:05,278 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:51:06,192 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 18:51:08,844 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:51:09,024 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:51:10,044 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:51:10,215 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:51:17,232 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:51:23,796 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 18:51:23,939 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 18:51:29,750 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 18:51:29,887 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 18:51:31,596 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 18:51:31,736 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 18:51:32,931 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 18:51:33,689 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 18:51:35,098 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 18:51:35,262 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 18:51:35,910 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 18:51:37,503 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 18:51:37,664 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 18:51:38,870 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:51:38,871 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToBuy_BUTTON
+2025-07-21 18:55:38,968 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:55:39,162 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:55:40,072 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 18:55:42,820 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:55:43,005 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:55:44,040 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:55:45,339 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:55:54,814 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:56:05,369 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 18:56:06,246 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 18:56:09,845 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 18:56:09,998 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 18:56:10,739 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 18:56:12,005 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 18:56:12,758 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 18:56:13,498 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 18:56:14,257 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 18:56:15,037 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 18:56:15,710 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 18:56:16,621 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 18:56:17,905 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 18:56:18,619 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:56:19,990 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 18:56:33,894 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 18:56:34,557 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 18:56:36,198 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 18:56:38,297 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 18:56:38,903 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 18:56:39,934 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 18:56:40,102 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 18:56:45,194 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 18:56:50,306 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 18:56:51,187 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 18:56:53,181 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 18:56:53,944 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 18:56:55,345 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 18:56:55,478 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 18:56:56,228 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 18:56:57,012 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 18:56:57,784 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 18:56:58,554 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 18:57:00,173 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 18:57:00,344 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 18:57:01,143 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 18:57:01,860 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 18:57:10,486 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 19:27:35,484 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:27:35,693 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:27:37,473 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 19:27:39,908 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:27:40,059 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:27:40,225 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:27:41,169 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:27:52,428 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 19:28:20,712 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:28:21,922 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:28:23,450 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 19:28:25,702 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:28:25,853 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:28:26,018 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:28:28,276 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:28:31,385 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 19:28:43,236 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 19:28:44,114 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 19:28:49,931 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 19:28:50,647 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 19:28:51,849 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 19:28:52,603 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 19:28:53,337 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 19:28:54,074 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 19:28:55,607 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 19:28:55,757 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 19:28:56,421 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 19:28:57,996 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 19:28:58,140 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 19:28:59,337 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 19:29:00,800 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 19:29:37,900 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:29:38,074 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:29:39,852 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 19:29:42,015 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:29:42,176 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:29:43,181 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:29:43,351 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:30:12,825 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:30:13,039 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:30:13,933 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 19:30:16,105 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:30:16,271 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:30:17,290 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:30:17,445 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:30:25,994 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 19:30:30,994 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 19:30:31,877 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 19:30:33,957 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 19:30:34,710 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 19:30:36,125 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 19:30:36,262 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 19:30:37,013 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 19:30:37,763 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 19:30:38,538 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 19:30:39,289 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 19:30:39,957 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 19:30:41,572 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 19:30:41,705 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 19:30:42,890 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 19:30:44,254 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 19:30:44,254 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectPaymentGoogle_Xpath
+2025-07-21 19:41:19,638 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:41:19,838 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:41:21,449 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 19:41:24,080 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:41:24,244 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:41:24,405 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:41:25,353 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:41:35,035 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 19:41:43,117 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 19:41:43,995 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 19:41:47,657 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 19:41:48,409 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 19:41:49,209 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 19:41:49,950 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 19:41:50,697 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 19:41:51,448 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 19:41:52,216 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 19:41:52,977 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 19:41:53,656 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 19:41:55,268 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 19:41:55,414 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 19:41:56,155 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 19:41:57,514 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 19:41:57,514 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectPaymentGoogle_Xpath
+2025-07-21 19:42:11,196 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:42:11,931 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:42:13,714 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 19:42:16,183 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:42:16,356 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:42:17,353 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:42:17,510 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:42:22,195 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 19:42:26,835 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 19:42:28,180 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 19:42:30,178 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 19:42:31,176 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 19:42:31,946 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 19:42:32,715 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 19:42:33,464 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 19:42:34,220 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 19:42:34,998 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 19:42:35,764 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 19:42:36,426 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 19:42:37,961 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 19:42:38,099 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 19:42:38,825 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 19:42:40,131 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 19:42:40,132 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectPaymentGoogle_Xpath
+2025-07-21 19:45:53,285 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:45:54,095 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:45:55,928 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 19:45:58,238 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:45:58,403 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:45:58,567 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:45:59,509 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:46:04,964 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 19:46:09,641 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 19:46:10,521 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 19:46:13,644 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 19:46:14,402 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 19:46:16,167 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 19:46:16,344 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 19:46:17,099 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 19:46:17,847 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 19:46:19,273 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 19:46:19,429 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 19:46:20,091 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 19:46:22,165 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 19:46:22,299 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 19:46:23,026 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 19:46:23,879 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 19:46:23,879 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectPaymentGoogle_Xpath
+2025-07-21 19:49:26,977 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:49:28,539 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:49:29,322 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 19:49:31,651 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:49:31,819 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:49:32,820 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:49:34,250 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:49:44,687 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 19:49:49,463 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 19:49:50,344 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 19:50:15,680 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:50:16,340 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:50:17,242 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 19:50:19,401 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:50:19,555 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:50:20,574 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:50:20,744 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:50:25,569 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 19:50:30,283 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 19:50:31,375 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 19:50:34,263 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 19:50:34,405 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 19:50:35,191 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 19:50:35,934 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 19:50:36,681 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 19:50:37,439 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 19:50:38,216 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 19:50:39,124 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 19:50:40,526 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 19:50:40,724 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 19:50:41,482 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 19:50:42,212 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 19:50:43,936 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 19:50:45,117 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 19:51:21,236 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:51:22,426 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:51:24,014 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 19:51:26,303 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:51:26,471 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:51:27,505 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:51:27,658 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:51:35,309 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 19:51:40,434 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 19:51:41,313 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 19:51:43,411 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 19:51:44,174 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 19:51:45,574 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 19:51:45,720 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 19:51:46,453 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 19:51:47,202 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 19:51:48,624 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 19:51:48,756 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 19:51:49,492 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 19:51:51,108 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 19:51:51,391 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 19:51:52,399 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 19:51:53,256 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 19:51:55,406 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 19:52:08,246 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 19:52:09,120 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 19:52:11,005 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 19:52:13,414 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 19:52:13,596 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 19:52:13,794 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 19:52:16,296 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 19:52:19,748 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 19:52:24,742 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 19:52:25,622 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 19:52:28,343 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 19:52:28,533 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 19:52:29,950 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 19:52:30,117 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 19:52:31,363 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 19:52:32,110 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 19:52:32,877 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 19:52:33,660 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 19:52:34,447 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 19:52:35,336 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 19:52:36,144 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 19:52:37,358 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 19:52:38,234 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 19:52:40,432 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 21:17:50,062 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 21:17:51,613 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 21:17:51,733 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 21:17:53,439 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 21:17:53,553 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 21:17:54,536 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 21:17:55,173 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 21:18:02,371 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 21:18:34,510 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 21:18:34,640 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 21:18:35,776 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 21:18:38,139 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 21:18:38,241 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 21:18:39,550 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 21:18:39,662 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 21:18:42,851 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 21:18:56,670 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 21:18:57,303 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 21:18:59,823 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 21:18:59,914 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 21:19:00,673 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 21:19:01,395 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 21:19:02,114 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 21:19:02,832 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 21:19:03,628 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 21:19:04,334 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 21:19:04,992 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 21:19:06,546 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 21:19:06,619 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 21:19:07,322 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 21:19:08,147 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 21:19:09,679 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:27:04,776 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:27:05,425 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:27:06,625 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 22:27:10,464 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:27:10,609 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:27:11,599 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:27:11,738 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:27:20,410 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:27:26,456 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:27:27,354 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:27:29,037 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:27:29,794 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:27:30,565 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:27:31,339 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:27:32,735 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:27:32,878 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:27:34,303 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:27:34,426 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:27:35,096 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:27:36,689 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:27:37,300 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:27:38,033 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:27:39,419 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:27:40,593 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:27:54,495 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:27:55,355 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:27:56,291 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 22:27:58,898 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:27:59,032 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:28:00,008 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:28:01,549 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:28:04,489 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:28:09,130 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:28:10,325 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:28:12,262 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:28:13,331 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:28:14,075 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:28:14,838 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:28:15,546 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:28:16,343 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:28:17,079 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:28:17,844 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:28:18,504 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:28:19,441 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:28:20,241 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:28:20,965 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:28:22,288 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:28:24,002 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:30:37,873 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:30:38,656 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:30:39,599 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 22:30:44,193 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:30:44,362 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:30:45,342 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:30:47,051 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:30:55,383 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:31:00,251 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:31:01,388 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:31:06,167 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:31:06,272 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:31:07,358 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:31:08,087 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:31:09,448 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:31:09,585 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:31:10,943 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:31:11,727 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:31:12,411 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:31:14,606 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:31:14,744 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:31:15,474 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:31:16,488 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:31:18,175 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:31:33,105 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:31:33,296 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:31:34,470 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 22:31:38,613 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:31:38,766 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:31:39,750 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:31:40,589 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:31:44,311 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:31:49,510 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:31:50,412 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:31:52,477 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:31:53,236 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:31:53,986 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:31:54,739 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:31:55,473 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:31:56,270 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:31:58,733 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:31:58,896 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:32:00,269 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:32:02,621 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:32:02,777 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:32:03,509 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:32:04,513 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:32:06,366 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:34:39,499 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:34:41,074 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:34:41,958 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 22:34:44,442 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:34:44,573 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:34:45,565 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:34:45,698 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:34:49,739 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:34:54,403 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:34:55,560 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:34:58,737 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:34:58,877 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:34:59,672 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:35:00,408 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:35:01,584 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:35:02,344 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:35:03,099 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:35:03,859 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:35:04,584 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:35:06,160 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:35:06,310 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:35:07,512 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:35:08,882 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:35:10,974 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:35:11,645 - BasePage.py:[27] - [INFO] - Clicking on an Element UsePromo_ANDROID_UIAUTOMATOR
+2025-07-21 22:37:14,722 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:37:15,551 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:37:16,673 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 22:37:18,706 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:37:18,853 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:37:18,998 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:37:20,472 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:37:29,073 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:37:33,652 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:37:34,631 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:37:36,958 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:37:37,698 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:37:38,456 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:37:39,215 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:37:39,951 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:37:40,695 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:37:41,468 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:37:42,258 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:37:42,919 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:37:44,506 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:37:44,639 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:37:45,360 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:37:46,689 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:37:48,319 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:37:49,955 - BasePage.py:[27] - [INFO] - Clicking on an Element UsePromo_ANDROID_UIAUTOMATOR
+2025-07-21 22:37:50,793 - BasePage.py:[27] - [INFO] - Clicking on an Element Coupon_discount_XPATH
+2025-07-21 22:37:51,539 - BasePage.py:[49] - [INFO] - Typing in an Element Coupon_discount_XPATH entered the value as : Basel
+2025-07-21 22:37:52,637 - BasePage.py:[27] - [INFO] - Clicking on an Element CouponDiscountBtn_ACCESSIBILITYID
+2025-07-21 22:37:58,887 - BasePage.py:[27] - [INFO] - Clicking on an Element PayGoogleBtn_XPATH
+2025-07-21 22:38:12,217 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:38:12,390 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:38:13,682 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 22:38:18,369 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:38:18,500 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:38:19,554 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:38:19,707 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:38:23,544 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:38:28,863 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:38:29,749 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:38:32,397 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:38:32,528 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:38:33,296 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:38:34,043 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:38:34,781 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:38:36,113 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:38:36,884 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:38:37,697 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:38:38,374 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:38:39,262 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:38:40,571 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:38:41,277 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:38:42,103 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:38:43,827 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:38:45,480 - BasePage.py:[27] - [INFO] - Clicking on an Element UsePromo_ANDROID_UIAUTOMATOR
+2025-07-21 22:38:46,649 - BasePage.py:[27] - [INFO] - Clicking on an Element Coupon_discount_XPATH
+2025-07-21 22:38:47,397 - BasePage.py:[49] - [INFO] - Typing in an Element Coupon_discount_XPATH entered the value as : Basel
+2025-07-21 22:38:48,078 - BasePage.py:[27] - [INFO] - Clicking on an Element CouponDiscountBtn_ACCESSIBILITYID
+2025-07-21 22:40:42,530 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:40:43,806 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:40:44,710 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 22:40:46,981 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:40:47,111 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:40:48,101 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:40:48,240 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:40:53,424 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:41:06,609 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:41:07,728 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:41:09,715 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:41:10,736 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:41:11,520 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:41:12,274 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:41:13,025 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:41:13,761 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:41:14,487 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:41:15,252 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:41:15,929 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:41:16,779 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:41:17,591 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:41:18,307 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:41:19,678 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:41:20,904 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:41:23,262 - BasePage.py:[27] - [INFO] - Clicking on an Element RedeemQitaf_XPATH
+2025-07-21 22:41:23,262 - BasePage.py:[49] - [INFO] - Typing in an Element QitafPhone_Xpath entered the value as : 508932570
+2025-07-21 22:41:23,906 - BasePage.py:[27] - [INFO] - Clicking on an Element VerifyQitaf_XPATH
+2025-07-21 22:42:33,216 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:42:33,398 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:42:35,300 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 22:42:37,084 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:42:37,688 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:42:38,683 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:42:39,876 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:42:48,838 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:42:53,465 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:42:54,347 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:42:56,953 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:42:57,079 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:42:57,854 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:42:58,832 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:42:59,578 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:43:00,332 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:43:01,763 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:43:01,892 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:43:02,548 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:43:04,143 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:43:04,713 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:43:05,438 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:43:06,788 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:43:08,118 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:43:10,691 - BasePage.py:[27] - [INFO] - Clicking on an Element RedeemQitaf_XPATH
+2025-07-21 22:43:10,778 - BasePage.py:[49] - [INFO] - Typing in an Element QitafPhone_XPATH entered the value as : 508932570
+2025-07-21 22:43:11,382 - BasePage.py:[27] - [INFO] - Clicking on an Element VerifyQitaf_XPATH
+2025-07-21 22:46:20,331 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:46:20,970 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:46:21,918 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 22:46:24,425 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:46:24,567 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:46:25,903 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:46:26,638 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:46:35,231 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:46:39,886 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:46:40,981 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:46:44,022 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:46:44,749 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:46:45,538 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:46:46,302 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:46:47,058 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:46:47,810 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:46:48,556 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:46:49,355 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:46:50,047 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:46:50,938 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:46:51,759 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:46:52,960 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:46:53,833 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:46:56,014 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:46:57,216 - BasePage.py:[27] - [INFO] - Clicking on an Element RedeemQitaf_XPATH
+2025-07-21 22:46:58,912 - BasePage.py:[49] - [INFO] - Typing in an Element QitafPhone_XPATH entered the value as : 508932570
+2025-07-21 22:46:59,530 - BasePage.py:[27] - [INFO] - Clicking on an Element VerifyQitaf_XPATH
+2025-07-21 22:47:22,934 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:47:23,130 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:47:23,984 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 22:47:27,139 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:47:27,290 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:47:28,276 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:47:29,155 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:47:33,486 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:47:38,071 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:47:38,953 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:47:41,151 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:47:41,892 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:47:42,644 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:47:43,393 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:47:44,137 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:47:44,865 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:47:45,618 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:47:46,414 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:47:47,078 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:47:50,388 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:48:18,836 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:48:19,954 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:48:20,836 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 22:48:23,088 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:48:23,217 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:48:23,369 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:48:24,344 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:48:34,321 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:49:05,780 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:49:05,942 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:49:06,795 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 22:49:09,217 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:49:09,365 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:49:10,335 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:49:11,927 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:49:15,048 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:49:20,109 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:49:21,002 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:49:23,112 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:49:23,853 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:49:24,619 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:49:25,380 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:49:26,743 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:49:26,885 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:49:27,661 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:49:28,434 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:49:29,096 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:49:30,646 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:49:30,778 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:49:32,020 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:49:32,865 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:49:35,093 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:49:36,748 - BasePage.py:[27] - [INFO] - Clicking on an Element RedeemQitaf_XPATH
+2025-07-21 22:49:38,122 - BasePage.py:[27] - [INFO] - Clicking on an Element QitafPhone_XPATH
+2025-07-21 22:49:38,994 - BasePage.py:[49] - [INFO] - Typing in an Element QitafPhone_XPATH entered the value as : 508932570
+2025-07-21 22:49:40,286 - BasePage.py:[27] - [INFO] - Clicking on an Element VerifyQitaf_XPATH
+2025-07-21 22:49:47,871 - BasePage.py:[27] - [INFO] - Clicking on an Element PayGoogleBtn_XPATH
+2025-07-21 22:50:41,592 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:50:41,792 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:50:42,705 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 22:50:44,909 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:50:45,021 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:50:45,117 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:50:46,085 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:50:51,302 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:51:21,471 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:51:22,418 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:51:23,325 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 22:51:26,146 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:51:26,284 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:51:27,332 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:51:28,314 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:51:32,212 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 22:51:36,845 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 22:51:38,166 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 22:51:40,255 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 22:51:41,182 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 22:51:41,949 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 22:51:42,697 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 22:51:44,088 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 22:51:44,218 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 22:51:45,409 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 22:51:46,171 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 22:51:47,183 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 22:51:48,764 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 22:51:48,900 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 22:51:50,105 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 22:51:50,963 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 22:51:53,158 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 22:51:54,796 - BasePage.py:[27] - [INFO] - Clicking on an Element PayGoogleBtn_XPATH
+2025-07-21 22:59:08,560 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:59:09,207 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:59:10,082 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 22:59:12,556 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:59:12,707 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:59:13,690 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:59:14,308 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 22:59:43,144 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 22:59:45,193 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 22:59:45,316 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 22:59:48,219 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 22:59:48,368 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 22:59:48,495 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 22:59:49,464 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:00:29,988 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 23:00:30,662 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 23:00:31,557 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Dubai
+2025-07-21 23:00:34,019 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 23:00:34,192 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 23:00:34,361 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 23:00:35,962 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:01:01,648 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 23:01:02,634 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 23:01:02,754 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 23:01:05,363 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 23:01:05,513 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 23:01:06,517 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 23:01:06,686 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:04:45,796 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 23:04:45,972 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 23:04:46,849 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Joudyan Jeddah
+2025-07-21 23:04:49,370 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 23:04:49,511 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 23:04:50,491 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 23:04:52,065 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:04:56,461 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 23:05:01,174 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 23:05:02,515 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 23:05:05,486 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 23:05:05,639 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 23:05:06,410 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 23:05:07,165 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 23:05:07,876 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 23:05:08,617 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 23:05:09,386 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 23:05:10,152 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 23:05:10,819 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 23:05:12,433 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 23:05:12,571 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 23:05:13,303 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 23:05:14,572 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 23:05:16,260 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 23:05:18,110 - BasePage.py:[27] - [INFO] - Clicking on an Element PayGoogleBtn_XPATH
+2025-07-21 23:05:20,571 - BasePage.py:[27] - [INFO] - Clicking on an Element Pay_ANDROID_UIAUTOMATOR
+2025-07-21 23:05:33,787 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 23:05:33,971 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 23:05:34,888 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 23:05:37,420 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 23:05:37,568 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 23:05:38,575 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 23:05:38,710 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:05:44,988 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 23:05:50,475 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 23:05:51,368 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 23:05:54,207 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 23:05:54,346 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 23:05:55,099 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 23:05:55,877 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 23:05:56,623 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 23:05:57,380 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 23:05:58,796 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 23:05:58,891 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 23:05:59,543 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 23:06:01,124 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 23:06:01,227 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 23:06:02,649 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 23:06:02,813 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 23:06:04,586 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 23:06:06,190 - BasePage.py:[27] - [INFO] - Clicking on an Element PayGoogleBtn_XPATH
+2025-07-21 23:06:08,583 - BasePage.py:[27] - [INFO] - Clicking on an Element Pay_ANDROID_UIAUTOMATOR
+2025-07-21 23:12:10,267 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 23:12:10,458 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 23:12:12,434 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 23:12:14,983 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 23:12:15,100 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 23:12:16,089 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 23:12:16,969 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:12:20,982 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 23:12:25,589 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 23:12:26,717 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 23:12:28,710 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 23:12:29,773 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 23:12:30,547 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 23:12:31,276 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 23:12:32,018 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 23:12:32,769 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 23:12:34,221 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 23:12:34,365 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 23:12:35,040 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 23:12:36,623 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 23:12:36,778 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 23:12:37,498 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 23:12:38,806 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 23:12:40,690 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 23:12:42,417 - BasePage.py:[27] - [INFO] - Clicking on an Element PayGoogleBtn_XPATH
+2025-07-21 23:12:43,712 - BasePage.py:[27] - [INFO] - Clicking on an Element Pay_ANDROID_UIAUTOMATOR
+2025-07-21 23:22:54,952 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 23:22:55,129 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 23:22:56,020 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Joudyan Jeddah
+2025-07-21 23:22:58,883 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 23:22:59,013 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 23:23:00,015 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 23:23:02,122 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:23:10,597 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 23:23:17,405 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 23:23:18,302 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 23:23:21,471 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 23:23:22,262 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 23:23:23,019 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 23:23:24,112 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 23:23:24,874 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 23:23:25,611 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 23:23:26,380 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 23:23:27,146 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 23:23:27,814 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 23:23:29,397 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 23:23:30,011 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 23:23:30,734 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 23:23:32,103 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 23:23:33,362 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 23:23:35,147 - BasePage.py:[27] - [INFO] - Clicking on an Element PayGoogleBtn_XPATH
+2025-07-21 23:23:36,421 - BasePage.py:[27] - [INFO] - Clicking on an Element Pay_ANDROID_UIAUTOMATOR
+2025-07-21 23:23:43,805 - BasePage.py:[27] - [INFO] - Clicking on an Element CheckoutTextBox_XPATH
+2025-07-21 23:23:45,010 - BasePage.py:[49] - [INFO] - Typing in an Element CheckoutTextBox_XPATH entered the value as : Checkout1!
+2025-07-21 23:23:45,256 - BasePage.py:[27] - [INFO] - Clicking on an Element ContinueBtn_XPATH
+2025-07-21 23:23:57,655 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 23:23:57,807 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 23:23:58,848 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 23:24:01,980 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 23:24:02,149 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 23:24:02,316 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 23:24:03,800 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:24:10,384 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 1
+2025-07-21 23:52:06,548 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 23:52:07,194 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 23:52:08,151 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Joudyan Jeddah
+2025-07-21 23:52:11,011 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 23:52:11,193 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 23:52:11,356 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 23:52:13,253 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:52:19,658 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 23:52:24,294 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 23:52:25,226 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 23:52:27,143 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 23:52:28,644 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 23:52:29,385 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 23:52:30,144 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 23:52:31,255 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 23:52:32,116 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 23:52:32,871 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 23:52:33,624 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 23:52:34,296 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 23:52:35,898 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 23:52:36,029 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 23:52:37,230 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 23:52:38,695 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 23:52:40,235 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 23:52:41,428 - BasePage.py:[27] - [INFO] - Clicking on an Element PayGoogleBtn_XPATH
+2025-07-21 23:52:43,708 - BasePage.py:[27] - [INFO] - Clicking on an Element Pay_ANDROID_UIAUTOMATOR
+2025-07-21 23:52:50,885 - BasePage.py:[27] - [INFO] - Clicking on an Element CheckoutTextBox_XPATH
+2025-07-21 23:52:52,595 - BasePage.py:[49] - [INFO] - Typing in an Element CheckoutTextBox_XPATH entered the value as : Checkout1!
+2025-07-21 23:52:52,866 - BasePage.py:[27] - [INFO] - Clicking on an Element ContinueBtn_XPATH
+2025-07-21 23:53:15,630 - BasePage.py:[27] - [INFO] - Clicking on an Element Explore_XPATH
+2025-07-21 23:53:16,723 - BasePage.py:[27] - [INFO] - Clicking on an Element Destination_ANDROID_UIAUTOMATOR
+2025-07-21 23:53:17,617 - BasePage.py:[49] - [INFO] - Typing in an Element SearchText_XPATH entered the value as : Kuwait
+2025-07-21 23:53:20,089 - BasePage.py:[27] - [INFO] - Clicking on an Element fromDate_ACCESSIBILITYID
+2025-07-21 23:53:20,233 - BasePage.py:[27] - [INFO] - Clicking on an Element toDate_ACCESSIBILITYID
+2025-07-21 23:53:21,240 - BasePage.py:[27] - [INFO] - Clicking on an Element NextBtn_ACCESSIBILITYID
+2025-07-21 23:53:22,731 - BasePage.py:[27] - [INFO] - Clicking on an Element DiscoverBtn_ACCESSIBILITYID
+2025-07-21 23:53:25,732 - BasePage.py:[38] - [INFO] - Clicking on an Element HotelCard_XPATHwith index : 0
+2025-07-21 23:53:30,352 - BasePage.py:[27] - [INFO] - Clicking on an Element RoomSelectButton_XPATH
+2025-07-21 23:53:31,246 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedBtn_ACCESSIBILITYID
+2025-07-21 23:53:33,129 - BasePage.py:[27] - [INFO] - Clicking on an Element FirstName_ANDROID_UIAUTOMATOR
+2025-07-21 23:53:34,256 - BasePage.py:[49] - [INFO] - Typing in an Element FirstName_ANDROID_UIAUTOMATOR entered the value as : Basel
+2025-07-21 23:53:35,027 - BasePage.py:[27] - [INFO] - Clicking on an Element LastName_XPATH
+2025-07-21 23:53:35,775 - BasePage.py:[49] - [INFO] - Typing in an Element LastName_XPATH entered the value as : Tarek
+2025-07-21 23:53:36,511 - BasePage.py:[27] - [INFO] - Clicking on an Element Email_ANDROID_UIAUTOMATOR
+2025-07-21 23:53:37,253 - BasePage.py:[49] - [INFO] - Typing in an Element Email_ANDROID_UIAUTOMATOR entered the value as : Basel_tarek@hotmail.com
+2025-07-21 23:53:38,660 - BasePage.py:[27] - [INFO] - Clicking on an Element Number_XPATH
+2025-07-21 23:53:38,800 - BasePage.py:[49] - [INFO] - Typing in an Element Number_XPATH entered the value as : 01128097000
+2025-07-21 23:53:39,471 - BasePage.py:[27] - [INFO] - Clicking on an Element Nationality_ANDROID_UIAUTOMATOR
+2025-07-21 23:53:40,371 - BasePage.py:[27] - [INFO] - Clicking on an Element Text_box_XPATH
+2025-07-21 23:53:41,195 - BasePage.py:[49] - [INFO] - Typing in an Element Text_box_XPATH entered the value as : EG
+2025-07-21 23:53:41,923 - BasePage.py:[27] - [INFO] - Clicking on an Element Egypt_ACCESSIBILITYID
+2025-07-21 23:53:43,223 - BasePage.py:[27] - [INFO] - Clicking on an Element ProceedToPay_XPATH
+2025-07-21 23:53:45,020 - BasePage.py:[27] - [INFO] - Clicking on an Element SelectGoogle_ANDROID_UIAUTOMATOR
+2025-07-21 23:53:46,637 - BasePage.py:[27] - [INFO] - Clicking on an Element PayGoogleBtn_XPATH
+2025-07-21 23:53:49,323 - BasePage.py:[27] - [INFO] - Clicking on an Element Pay_ANDROID_UIAUTOMATOR
+2025-07-21 23:53:56,042 - BasePage.py:[27] - [INFO] - Clicking on an Element CheckoutTextBox_XPATH
+2025-07-21 23:53:56,786 - BasePage.py:[49] - [INFO] - Typing in an Element CheckoutTextBox_XPATH entered the value as : Checkout1!
+2025-07-21 23:53:56,976 - BasePage.py:[27] - [INFO] - Clicking on an Element ContinueBtn_XPATH

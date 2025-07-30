@@ -22,11 +22,28 @@ class GuestPage(BasePage):
         self.click("Text_box_XPATH")
         self.type("Text_box_XPATH","EG")
         self.click("Egypt_ACCESSIBILITYID")
-        self.click("NextBtn1_ACCESSIBILITYID")
+        return self
 
 
+    def  BusinessPurpose(self):
+        self.click("BusinessPurpose_BUTTON")
+        return self
 
+    def ProceedToBuy(self):
+        self.click("ProceedToPay_XPATH")
+        return self
+
+    def SelectPaymentGoogle(self):
+        self.click("SelectGoogle_ANDROID_UIAUTOMATOR")
         return PaymentPage(self.driver)
+
+    def SelectPaymentCard(self):
+        self.click("SelectCard_ANDROID_UIAUTOMATOR")
+        return PaymentPage(self.driver)
+
+
+
+
 
 
 

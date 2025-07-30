@@ -15,12 +15,27 @@ class RoomSelectionPage(BasePage):
             self.click("CancelNonRefund_ACCESSIBILITYID")
         return self
 
-    def choose_meal(self, breakfast: bool):
+    def choose_Breakfast(self, breakfast: bool):
         if breakfast:
             self.click("MealBreakfast_XPATH")
         else:
             self.click("MealRoomOnly_ACCESSIBILITYID")
         return self
+
+    def choose_HalfBoard(self, half_board: bool):
+        if half_board:
+            self.click("MealHalfBoard_XPATH")
+        else:
+            self.click("MealRoomOnly_ACCESSIBILITYID")
+        return self
+
+    def choose_FullBoard(self, full_board: bool):
+        if full_board:
+            self.click("MealFullBoard_XPATH")
+        else:
+            self.click("MealRoomOnly_ACCESSIBILITYID")
+        return self
+
 
     def tap_proceed(self):
         self.click("ProceedBtn_ACCESSIBILITYID")

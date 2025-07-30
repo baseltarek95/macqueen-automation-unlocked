@@ -6,7 +6,7 @@ from selenium.common import NoSuchElementException, StaleElementReferenceExcepti
 from Page.BasePage import BasePage
 from Page.HotelDetailPage import HotelDetailPage
 from Utilities import configReader
-
+from Utilities.scroll_util import ScrollUtil
 
 
 class HotelListPage(BasePage):
@@ -45,3 +45,33 @@ class HotelListPage(BasePage):
 
         # after MAX_SCROLLS attempts, still nothing
         raise AssertionError("No available hotels found after scrolling")
+
+    def select_sortRecommended(self):
+        self.click("SortFilterBtn_XPATH")
+        self.click("SortRecommendedBtn_XPATH")
+        self.click("SortConfirmBtn_XPATH")
+        return self
+
+    def select_sortRating(self):
+        self.click("SortFilterBtn_XPATH")
+        self.click("SortRating_XPATH")
+        self.click("SortConfirmBtn_XPATH")
+        return self
+
+    def select_sortDistance(self):
+        self.click("SortFilterBtn_XPATH")
+        self.click("SortDistance_XPATH")
+        self.click("SortConfirmBtn_XPATH")
+        return self
+
+    def select_sortPrice(self):
+        self.click("SortFilterBtn_XPATH")
+        self.click("SortPrice_XPATH")
+        self.click("SortConfirmBtn_XPATH")
+        return self
+
+    def select_filter_option(self, option_text: str):
+        self.click("FilterBtn_ANDROID_UIAUTOMATOR")
+        ScrollUtil.scroll_to_text(option_text, self.driver).click()
+        self.click("ShowResults_XPATH")
+        return self

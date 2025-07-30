@@ -5,9 +5,14 @@ from selenium.common import NoSuchElementException
 class ScrollUtil:
 
     @staticmethod
-    def scrollToTextByAndroidUIAutomator(text,driver):
-        driver.find_element_by_android_uiautomator("new UiScrollable(new UiSelector().scrollable(true).instance("
-                                                   "0)).scrollIntoView(new UiSelector().textContains(\""+text+"\").instance(0))").click()
+    def scroll_to_text(description: str, driver):
+        ui = (
+            'new UiScrollable(new UiSelector()'
+            '.scrollable(true).instance(0))'
+            f'.scrollIntoView(new UiSelector()'
+            f'.descriptionContains("{description}").instance(0))'
+        )
+        return driver.find_element(AppiumBy.ANDROID_UIAUTOMATOR, ui)
 
 
     @staticmethod
